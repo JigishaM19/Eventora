@@ -1,0 +1,17 @@
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+*.pem
+*.key
+
+# Generated runtime outputs & OS files
+generated/
+.DS_Store
+Thumbs.db
